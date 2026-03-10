@@ -1,0 +1,2 @@
+# procurement-request-management-system-with-AI-powered-automatic-data-extraction
+Web-based procurement request management system with AI-powered automatic data extraction from German vendor PDF offers: regex rules as primary extraction engine with LLM fallback via OpenAI GPT-4o for unrecognized formats. Features status tracking, order line management and commodity group auto-suggestion. Built with FastAPI, Streamlit and SQLite.
