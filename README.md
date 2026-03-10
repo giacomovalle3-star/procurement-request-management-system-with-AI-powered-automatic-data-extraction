@@ -88,24 +88,26 @@ source /home/giacomo/venvs/giacomo_ml/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Set the OpenAI API key (optional)
+### 3. Set the OpenAI API key 
 ```bash
 export OPENAI_API_KEY="your-key-here"
 ```
 
 ### 4. Start the backend (Terminal 1)
 ```bash
-cd PROJECT_ASKLIO
+cd PROJECT
 python backend.py
 ```
 The API will be available at `http://localhost:8000`
+## DETAILED INFO TO RUN AT THE BOTTOM
 
 ### 5. Start the frontend (Terminal 2)
 ```bash
-cd PROJECT_ASKLIO
+cd PROJECT
 streamlit run frontend.py
 ```
 The app will be available at `http://localhost:8501`
+## DETAILED INFO TO RUN AT THE BOTTOM
 
 ---
 
@@ -131,8 +133,32 @@ When a user uploads a vendor PDF:
 The system covers all 50 commodity groups defined in the specification, across 7 categories:
 General Services, Facility Management, Publishing Production, Information Technology, Logistics, Marketing & Advertising, Production.
 
+
 ---
 
 ## Data Storage
 
 All data is stored in a local SQLite database (`procurement.db`), created automatically on first run. No external database setup required.
+
+## DETAILED INFO TO RUN 
+
+Open Terminal 1
+source /home/giacomo/venvs/giacomo_ml/bin/activate
+
+,then
+
+export OPENAI_API_KEY="key"
+
+,then
+
+cd ~/assign/PROJECT && python backend.py
+
+After Open Terminal 2
+source /home/giacomo/venvs/giacomo_ml/bin/activate
+
+,then
+
+cd ~/assign/PROJECT && streamlit run frontend.py
+
+
+
