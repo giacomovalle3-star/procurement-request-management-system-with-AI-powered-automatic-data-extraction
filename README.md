@@ -30,7 +30,7 @@ A web-based application that allows users to create and manage procurement reque
 ## Project Structure
 
 ```
-PROJECT_ASKLIO/
+PROJECT
 ├── frontend.py        # Streamlit UI — form, overview, detail view
 ├── backend.py         # FastAPI REST API — endpoints for requests and status
 ├── businesslogic.py   # PDF extraction pipeline (regex + LLM fallback)
@@ -159,6 +159,7 @@ source /home/giacomo/venvs/giacomo_ml/bin/activate
 ,then
 
 cd ~/assign/PROJECT && streamlit run frontend.py
+
 
 
 
